@@ -1,7 +1,7 @@
 {
-  "versionCode": 224,
-  "versionName": "2.122",
-  "apkUrl": "https://github.com/Motio-training/motio-updates/releases/download/v2.122/motio.apk",
-  "sha256": "8edf4746c97a67093be05a9e0f6594060db7632cdb6e269f48ce4bb620ff05fd",
-  "notes": "Messages d amis et bilan de Moti sur le widget (Ouvrir, Effacer), Exercice suivant par megarde sans perdre la recuperation."
+  "versionCode": 225,
+  "versionName": "2.123",
+  "apkUrl": "https://github.com/Motio-training/motio-updates/releases/download/v2.123/motio.apk",
+  "sha256": "9be51eed545232bf95b8aa5dabc9780dc204de69f062ad0bcc5ae10cec708ca4",
+  "notes": "Exercice suivant pendant la recup : page Echauffement directe. La recup precedente tourne sans se montrer ni sonner, et revient avec la fleche."
 }
